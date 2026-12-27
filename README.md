@@ -229,7 +229,7 @@ These checks are not a full Z-Image GPU generation benchmark.
 
 ## License and credits
 
-MIT, © 2026 Wilfred Helmig. The preview, prompt helpers and astronaut icon are
+MIT, © 2026 Cyberdelia. The preview, prompt helpers and astronaut icon are
 shared with Cyberdelia's Krea2 Two Character Composer. The regional engine here
 uses ComfyUI's native hooks and masks and contains no Krea2 attention patch.
 Optional NegPiP support calls the separately installed AGPL-3.0 extension.
